@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Motion Jacket - C.Voyagers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+   <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <span class="light-mode"><i class="fas fa-sun"></i></span>
+        <span class="dark-mode"><i class="fas fa-moon"></i></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-logo">
+                <a href="index.html">
+                    <span class="logo-text">abid.a</span>
+                    <span class="logo-dot"></span>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="cart.html" class="nav-cart"><i class="fas fa-shopping-bag"></i> <span class="cart-count">0</span></a>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    
+    <main class="product-detail-page">
+        <div class="breadcrumbs">
+            <a href="index.html">Home</a> / 
+            <a href="products.html">Products</a> / 
+            <a href="#">Jackets & Coats</a> / 
+            <span>3D Motion Jacket</span>
+        </div>
+        
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <div class="main-image">
+                    <img src="https://dummyimage.com/600x800/3a0ca3/ffffff&text=3D+Motion+Jacket" alt="3D Motion Jacket">
+                </div>
+                <div class="thumbnail-images">
+                    <div class="thumbnail active">
+                        <img src="https://dummyimage.com/100x100/3a0ca3/ffffff&text=Front" alt="Thumbnail 1">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="https://dummyimage.com/100x100/7209b7/ffffff&text=Back" alt="Thumbnail 2">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="https://dummyimage.com/100x100/f72585/ffffff&text=Side" alt="Thumbnail 3">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="https://dummyimage.com/100x100/4cc9f0/ffffff&text=Detail" alt="Thumbnail 4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-info">
+                <h1>3D Motion Jacket</h1>
+                <div class="product-meta">
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <a href="#reviews" class="review-count">42 reviews</a>
+                    </div>
+                    <div class="product-sku">SKU: CV-MJ-001</div>
+                    <div class="product-availability">In Stock (15 available)</div>
+                </div>
+                
+                <div class="product-price">
+                    <span class="current-price">$129.99</span>
+                    <span class="original-price">$179.99</span>
+                    <span class="discount">28% OFF</span>
+                </div>
+                
+                <div class="product-description">
+                    <p>Our signature 3D Motion Jacket features innovative fabric technology that creates subtle, elegant animations when in motion. The embedded micro-LEDs respond to movement, creating a dynamic visual effect that's sure to turn heads.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Water-resistant outer shell</li>
+                        <li><i class="fas fa-check"></i> Breathable lining</li>
+                        <li><i class="fas fa-check"></i> Multiple animation modes</li>
+                        <li><i class="fas fa-check"></i> USB rechargeable battery (lasts 30+ hours)</li>
+                        <li><i class="fas fa-check"></i> Machine washable (remove battery pack first)</li>
+                    </ul>
+                </div>
+                
+                <div class="product-variations">
+                    <div class="variation color-variation">
+                        <h4>Color:</h4>
+                        <div class="color-options">
+                            <div class="color-option active" style="background-color: #3a0ca3;" data-color="Midnight Blue"></div>
+                            <div class="color-option" style="background-color: #000000;" data-color="Black"></div>
+                            <div class="color-option" style="background-color: #7209b7;" data-color="Electric Purple"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="variation size-variation">
+                        <h4>Size:</h4>
+                        <div class="size-options">
+                            <div class="size-option">XS</div>
+                            <div class="size-option">S</div>
+                            <div class="size-option active">M</div>
+                            <div class="size-option">L</div>
+                            <div class="size-option">XL</div>
+                        </div>
+                        <a href="#" class="size-guide">Size Guide</a>
+                    </div>
+                </div>
+                
+                <div class="product-actions">
+                    <div class="quantity-selector">
+                        <button class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                        <input type="number" value="1" min="1" max="10">
+                        <button class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <button class="btn-primary add-to-cart-btn">Add to Cart</button>
+                    <button class="btn-secondary buy-now-btn">Buy Now</button>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i> Add to Wishlist</button>
+                </div>
+                
+                <div class="product-share">
+                    <span>Share:</span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                
+                <div class="product-details-accordion">
+                    <div class="accordion-item active">
+                        <div class="accordion-header">
+                            <h4>Details & Care</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Material: 85% Polyester, 12% Spandex, 3% Electronic Components</p>
+                            <p>Care: Machine wash cold, gentle cycle. Remove battery pack before washing. Do not bleach. Lay flat to dry. Do not iron directly on animated sections.</p>
+                            <p>Origin: Designed in New York, Manufactured in Japan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Shipping & Returns</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Free standard shipping on all orders over $100. Express shipping available at checkout.</p>
+                            <p>30-day return policy. Item must be unworn, unwashed with tags attached.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <section class="product-tabs">
+            <div class="tab-headers">
+                <div class="tab-header active" data-tab="description">Description</div>
+                <div class="tab-header" data-tab="specs">Technical Specs</div>
+                <div class="tab-header" data-tab="reviews">Reviews (42)</div>
+            </div>
+            
+            <div class="tab-content active" id="description">
+                <h3>Product Story</h3>
+                <p>The 3D Motion Jacket represents the pinnacle of our innovative design philosophy. Created in collaboration with leading textile engineers and digital artists, this jacket blurs the line between fashion and technology.</p>
+                <p>Each jacket features hundreds of micro-LEDs embedded in a flexible, washable substrate that creates fluid animations when in motion. The patterns were designed by award-winning motion graphics artists to complement the human form.</p>
+                <img src="https://dummyimage.com/800x400/cccccc/333333&text=Design+Process" class="tab-image">
+                
+                <h3>How It Works</h3>
+                <p>The jacket includes a small, rechargeable battery pack (included) that powers the LED array. A discreet control panel on the inner cuff allows you to switch between animation modes or turn the effects off completely.</p>
+                <p>Three different animation modes are available:</p>
+                <ul>
+                    <li><strong>Subtle Pulse:</strong> Gentle, slow animations that respond to movement</li>
+                    <li><strong>Dynamic Flow:</strong> More pronounced effects that create a sense of motion</li>
+                    <li><strong>Color Shift:</strong> Gradual color transitions across the jacket surface</li>
+                </ul>
+            </div>
+            
+            <div class="tab-content" id="specs">
+                <div class="specs-grid">
+                    <div class="spec-item">
+                        <h4>Materials</h4>
+                        <p>85% Polyester, 12% Spandex, 3% Electronic Components</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Battery Life</h4>
+                        <p>30+ hours (varies by animation mode)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Charging Time</h4>
+                        <p>2 hours (USB-C charging port)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Water Resistance</h4>
+                        <p>IPX4 (splash resistant)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Weight</h4>
+                        <p>1.2 kg (including battery pack)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Care Instructions</h4>
+                        <p>Machine wash cold (remove battery pack), lay flat to dry</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="reviews">
+                <div class="review-summary">
+                    <div class="overall-rating">
+                        <div class="rating-number">4.5</div>
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="rating-count">42 reviews</div>
+                    </div>
+                    
+                    <div class="rating-bars">
+                        <div class="rating-bar">
+                            <span class="star-count">5 <i class="fas fa-star"></i></span>
+                            <div class="bar-container">
+                                <div class="bar" style="width: 70%;"></div>
+                            </div>
+                            <span class="percentage">70%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="star-count">4 <i class="fas fa-star"></i></span>
+                            <div class="bar-container">
+                                <div class="bar" style="width: 20%;"></div>
+                            </div>
+                            <span class="percentage">20%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="star-count">3 <i class="fas fa-star"></i></span>
+                            <div class="bar-container">
+                                <div class="bar" style="width: 5%;"></div>
+                            </div>
+                            <span class="percentage">5%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="star-count">2 <i class="fas fa-star"></i></span>
+                            <div class="bar-container">
+                                <div class="bar" style="width: 3%;"></div>
+                            </div>
+                            <span class="percentage">3%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="star-count">1 <i class="fas fa-star"></i></span>
+                            <div class="bar-container">
+                                <div class="bar" style="width: 2%;"></div>
+                            </div>
+                            <span class="percentage">2%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-form">
+                    <h3>Write a Review</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="review-rating">Your Rating</label>
+                            <div class="rating-input">
+                                <i class="far fa-star" data-rating="1"></i>
+                                <i class="far fa-star" data-rating="2"></i>
+                                <i class="far fa-star" data-rating="3"></i>
+                                <i class="far fa-star" data-rating="4"></i>
+                                <i class="far fa-star" data-rating="5"></i>
+                                <input type="hidden" id="review-rating" name="rating" value="0">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-name">Name</label>
+                            <input type="text" id="review-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-email">Email</label>
+                            <input type="email" id="review-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-title">Review Title</label>
+                            <input type="text" id="review-title" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="review-text">Your Review</label>
+                            <textarea id="review-text" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Submit Review</button>
+                    </form>
+                </div>
+                
+                <div class="review-list">
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Alex Johnson</h4>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-date">May 15, 2023</div>
+                        </div>
+                        <h5 class="review-title">Absolutely stunning!</h5>
+                        <div class="review-content">
+                            <p>I've never owned anything like this before. The animations are subtle but really make the jacket stand out. I've received so many compliments every time I wear it. The battery life is impressive too - I've worn it several times and only needed to charge it once.</p>
+                        </div>
+                        <div class="review-helpful">
+                            <span>Helpful?</span>
+                            <button class="helpful-btn">Yes (12)</button>
+                            <button class="helpful-btn">No (0)</button>
+                            <a href="#" class="report-link">Report</a>
+                        </div>
+                    </div>
+                    
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Sarah K.</h4>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-date">April 28, 2023</div>
+                        </div>
+                        <h5 class="review-title">Great but runs small</h5>
+                        <div class="review-content">
+                            <p>Love the design and technology, but I found it runs a bit small. I usually wear medium but had to exchange for a large. The animations are really cool though, especially at night. Customer service was helpful with the exchange process.</p>
+                        </div>
+                        <div class="review-helpful">
+                            <span>Helpful?</span>
+                            <button class="helpful-btn">Yes (8)</button>
+                            <button class="helpful-btn">No (1)</button>
+                            <a href="#" class="report-link">Report</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="related-products">
+            <div class="section-header">
+                <h2>You May Also Like</h2>
+                <p>Complete your look with these complementary pieces</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://dummyimage.com/300x400/7209b7/ffffff&text=Related+1" class="main-image">
+                        <img src="https://dummyimage.com/300x400/3a0ca3/ffffff&text=Back+View" class="hover-image">
+                        <div class="product-actions">
+                            <button class="quick-view"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Techwear Pants</h3>
+                        <div class="product-price">
+                            <span class="current-price">$79.99</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://dummyimage.com/300x400/f72585/ffffff&text=Related+2" class="main-image">
+                        <img src="https://dummyimage.com/300x400/3a0ca3/ffffff&text=Detail+View" class="hover-image">
+                        <div class="product-actions">
+                            <button class="quick-view"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">LED Accessory Set</h3>
+                        <div class="product-price">
+                            <span class="current-price">$39.99</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://dummyimage.com/300x400/4cc9f0/ffffff&text=Related+3" class="main-image">
+                        <img src="https://dummyimage.com/300x400/7209b7/ffffff&text=Side+View" class="hover-image">
+                        <div class="product-actions">
+                            <button class="quick-view"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smart Fabric Scarf</h3>
+                        <div class="product-price">
+                            <span class="current-price">$49.99</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+     <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <a href="index.html">
+                        <span class="logo-text">abid.a</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                </div>
+                <p class="footer-about">abid.a is a premium fashion brand specializing in innovative 3D animated clothing that combines cutting-edge technology with high fashion.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">Shop</h3>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Sale Items</a></li>
+                    <li><a href="#">Limited Edition</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">Help</h3>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">About</h3>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h3 class="footer-title">Newsletter</h3>
+                <p>Subscribe for exclusive offers and updates</p>
+                <form class="footer-newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="payment-methods">
+                    <img src="https://dummyimage.com/40x25/ffffff/000000&text=Visa" alt="Visa">
+                    <img src="https://dummyimage.com/40x25/ffffff/000000&text=MC" alt="Mastercard">
+                    <img src="https://dummyimage.com/40x25/ffffff/000000&text=Amex" alt="Amex">
+                    <img src="https://dummyimage.com/40x25/ffffff/000000&text=PayPal" alt="PayPal">
+                    <img src="https://dummyimage.com/40x25/ffffff/000000&text=ApplePay" alt="Apple Pay">
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="copyright">&copy; 2025 abid.a. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Same footer as index.html -->
+</body>
+<script src="script.js"></script>
+</html>
